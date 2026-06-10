@@ -2,7 +2,7 @@ import mongoose from 'mongoose';
 
 export const connectDB = async () => {
   try {
-    const conn = await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/physics_society', {
+    const conn = await mongoose.connect(process.env.MONGODB_URI_MONGODB_URI || 'mongodb://localhost:27017/physics_society', {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });
