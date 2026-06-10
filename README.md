@@ -1,6 +1,6 @@
 # Physics Society Backend Server
 
-A modern Express.js backend server for the Physics Society website built with ES6 modules, MongoDB, and comprehensive authentication.
+A modern Express.js backend server for the Physics Society website built with ES6 modules, MongoDB, and comprehensive authentication
 
 ## 🚀 Features
 
